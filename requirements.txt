@@ -1,0 +1,13 @@
+tensorflow
+pandas 
+numpy 
+scikit-learn
+tensorboard
+matplotlib
+streamlit
+scikeras
+keras
+nltk
+
+# conda create -p --name venv-project python=3.10
+# conda activate venv-project
